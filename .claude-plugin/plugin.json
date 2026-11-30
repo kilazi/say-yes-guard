@@ -1,0 +1,27 @@
+{
+  "name": "say-yes-guard",
+  "version": "0.1.0",
+  "description": "Stop hooks that send your agent back to work when it parks a direct request behind 'say yes and I'll do it', or asks again for a go you already gave.",
+  "author": {
+    "name": "kilazi",
+    "url": "https://kilazi.com"
+  },
+  "homepage": "https://kilazi.com/wiki/say-yes-guard/",
+  "repository": "https://github.com/kilazi/say-yes-guard",
+  "license": "Apache-2.0",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "stop-hook",
+    "agent-autonomy",
+    "permission-prompts"
+  ],
+  "userConfig": {
+    "enabled": {
+      "type": "boolean",
+      "title": "Enabled",
+      "description": "Turn both say-yes-guard checks on or off.",
+      "default": true
+    }
+  }
+}
